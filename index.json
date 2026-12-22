@@ -2,6 +2,19 @@
   "versao": 1,
   "icones": [
     {
+      "arquivo": "blender.png",
+      "nome": "Blender",
+      "executaveis": [
+        "blender.exe",
+        "blender-launcher.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 52344,
+      "sha256": "82869238b4e44ddadac179c5a251052bf06d8b7e4eb64eddc9d31d14d92de220"
+    },
+    {
       "arquivo": "discord.png",
       "nome": "Discord",
       "executaveis": [
@@ -12,6 +25,20 @@
       "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
       "tamanho": 95238,
       "sha256": "91c06431e3ad7ab738faa9346efa10d7bdd893b8c0fcc3656de8c07fbb423771"
+    },
+    {
+      "arquivo": "minecraft.png",
+      "nome": "Minecraft",
+      "executaveis": [
+        "MinecraftLauncher.exe",
+        "Minecraft.exe",
+        "Minecraft.Windows.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 141823,
+      "sha256": "eeb995e83bd1cbcc02b76319471593048ec9ab26a6c4a593b366f2ef78b7533a"
     },
     {
       "arquivo": "msedge.png",
@@ -85,6 +112,18 @@
       "sha256": "6a03434b7eda129647f10cb2551a0110166866aa6819e17e4192988fc2331cc6"
     },
     {
+      "arquivo": "qbittorrent.png",
+      "nome": "qBittorrent",
+      "executaveis": [
+        "qbittorrent.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 64388,
+      "sha256": "5272dd349d86103b57ee1c0c4c0707a80db76735d470205987b4c0559f4e74eb"
+    },
+    {
       "arquivo": "spotify.png",
       "nome": "Spotify",
       "executaveis": [
@@ -131,6 +170,18 @@
       "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
       "tamanho": 51378,
       "sha256": "96738805ca0d220e383128355b74a94d5bc830453b67423f614d9618e3dfc485"
+    },
+    {
+      "arquivo": "winword.png",
+      "nome": "Word",
+      "executaveis": [
+        "WINWORD.EXE"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 37907,
+      "sha256": "d19e51985a79ecefa582145848ddc5ed91d6f45f4d569a0bef7be37cb667f38e"
     }
   ]
 }
