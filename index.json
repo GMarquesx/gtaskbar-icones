@@ -1,0 +1,136 @@
+{
+  "versao": 1,
+  "icones": [
+    {
+      "arquivo": "discord.png",
+      "nome": "Discord",
+      "executaveis": [
+        "Discord.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 95238,
+      "sha256": "91c06431e3ad7ab738faa9346efa10d7bdd893b8c0fcc3656de8c07fbb423771"
+    },
+    {
+      "arquivo": "msedge.png",
+      "nome": "Microsoft Edge",
+      "executaveis": [
+        "msedge.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 106134,
+      "sha256": "4a60f40c4106a1b82fdbad830287aae10a5cc2411e3059bdb48e46363a44bf79"
+    },
+    {
+      "arquivo": "netflix.png",
+      "nome": "Netflix",
+      "executaveis": [],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 18579,
+      "sha256": "a70b5d05a76807a114be361f2ebe134e129e5ee8a0de3802788851ce5649019e"
+    },
+    {
+      "arquivo": "onedrive.png",
+      "nome": "OneDrive",
+      "executaveis": [
+        "OneDrive.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 56588,
+      "sha256": "8c2a073fee6bd49d29bdaa5ab0a9a08966c801a99005c62923598d54a68a873d"
+    },
+    {
+      "arquivo": "onenote.png",
+      "nome": "OneNote",
+      "executaveis": [
+        "ONENOTE.EXE"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 35303,
+      "sha256": "4db2d5f41fab25e69acd24a9542e3c47105d72209d102cb901456330165f6bd4"
+    },
+    {
+      "arquivo": "outlook.png",
+      "nome": "Outlook",
+      "executaveis": [
+        "OUTLOOK.EXE",
+        "olk.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 48969,
+      "sha256": "5d489c8642586deafb4f30891ac483b4734f756b93c83541c6b20c2ede697505"
+    },
+    {
+      "arquivo": "powerpnt.png",
+      "nome": "PowerPoint",
+      "executaveis": [
+        "POWERPNT.EXE"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 32035,
+      "sha256": "6a03434b7eda129647f10cb2551a0110166866aa6819e17e4192988fc2331cc6"
+    },
+    {
+      "arquivo": "spotify.png",
+      "nome": "Spotify",
+      "executaveis": [
+        "Spotify.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 59068,
+      "sha256": "7be6a8b09d66f8317f5335762f485fd8e2e0f1c43d5bc3a832f68038da556b80"
+    },
+    {
+      "arquivo": "steam.png",
+      "nome": "Steam",
+      "executaveis": [
+        "steam.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 86925,
+      "sha256": "c7b6eeed65642af1e1664a8d13c6d3ea7112c89b8af7cef0f762217d1f279e04"
+    },
+    {
+      "arquivo": "teams.png",
+      "nome": "Microsoft Teams",
+      "executaveis": [
+        "ms-teams.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 72369,
+      "sha256": "2a0796e05274e1d298b4817bbd20c730f4d82e792c669c54e3d1274bacad4d78"
+    },
+    {
+      "arquivo": "teamviewer.png",
+      "nome": "TeamViewer",
+      "executaveis": [
+        "TeamViewer.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 51378,
+      "sha256": "96738805ca0d220e383128355b74a94d5bc830453b67423f614d9618e3dfc485"
+    }
+  ]
+}
