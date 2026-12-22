@@ -2,6 +2,18 @@
   "versao": 1,
   "icones": [
     {
+      "arquivo": "afterfx.png",
+      "nome": "After Effects",
+      "executaveis": [
+        "AfterFX.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 25684,
+      "sha256": "a073132871bb344e51a429b4f11ca7df12d7286ab7c18222f5974cf61546c7ab"
+    },
+    {
       "arquivo": "blender.png",
       "nome": "Blender",
       "executaveis": [
@@ -15,6 +27,19 @@
       "sha256": "82869238b4e44ddadac179c5a251052bf06d8b7e4eb64eddc9d31d14d92de220"
     },
     {
+      "arquivo": "calculadora.png",
+      "nome": "Calculadora",
+      "executaveis": [
+        "CalculatorApp.exe",
+        "calc.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 62000,
+      "sha256": "1697a517421e7a257aeee16842dcfb0712f79bf5409160fa354a2a56c9d8e512"
+    },
+    {
       "arquivo": "discord.png",
       "nome": "Discord",
       "executaveis": [
@@ -25,6 +50,30 @@
       "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
       "tamanho": 95238,
       "sha256": "91c06431e3ad7ab738faa9346efa10d7bdd893b8c0fcc3656de8c07fbb423771"
+    },
+    {
+      "arquivo": "excel.png",
+      "nome": "Excel",
+      "executaveis": [
+        "EXCEL.EXE"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 38393,
+      "sha256": "de14f20119a94f9277513c1a176808442f97fecc356d5d6995f500da593d4c1e"
+    },
+    {
+      "arquivo": "illustrator.png",
+      "nome": "Illustrator",
+      "executaveis": [
+        "Illustrator.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 19679,
+      "sha256": "873793ac8dcb35bda9c394b0c65c75cbc14a30a4f7e6e2bf53f28ae9502522ef"
     },
     {
       "arquivo": "minecraft.png",
@@ -170,6 +219,31 @@
       "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
       "tamanho": 51378,
       "sha256": "96738805ca0d220e383128355b74a94d5bc830453b67423f614d9618e3dfc485"
+    },
+    {
+      "arquivo": "telegram.png",
+      "nome": "Telegram",
+      "executaveis": [
+        "Telegram.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 89521,
+      "sha256": "798a002387a33d6f662a442e063fd698bc4971090d18d76c12e6a36d66abea62"
+    },
+    {
+      "arquivo": "whatsapp.png",
+      "nome": "WhatsApp",
+      "executaveis": [
+        "WhatsApp.exe",
+        "WhatsApp.Root.exe"
+      ],
+      "autor": "Elias",
+      "licenca": "Free for commercial use",
+      "origem": "https://icon-icons.com/pack/macos-big-sur/3053",
+      "tamanho": 102232,
+      "sha256": "775f2c7372cb584d7866620c16a7d85d12a443d8b36906bc308512d8f08c7b85"
     },
     {
       "arquivo": "winword.png",
